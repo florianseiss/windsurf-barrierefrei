@@ -1,4 +1,5 @@
 import { FormEvent } from "react";
+import { Link } from "react-router-dom";
 
 export function Kontakt() {
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
@@ -73,6 +74,16 @@ export function Kontakt() {
                 Jetzt Schnellcheck anfragen
               </button>
             </form>
+            <p className="mt-6 max-w-xl text-sm font-semibold leading-relaxed text-blue-primary sm:text-base">
+              Mit dem Absenden des Formulars stimmen Sie der Verarbeitung Ihrer Daten gemäß unserer{" "}
+              <Link
+                to="/datenschutz"
+                className="rounded-sm font-bold text-blue-primary underline underline-offset-4 outline-none hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-primary focus-visible:ring-offset-2 focus-visible:ring-offset-white"
+              >
+                Datenschutzerklärung
+              </Link>{" "}
+              zu.
+            </p>
           </section>
 
           <section aria-labelledby="kontakt-details-heading">
@@ -100,6 +111,10 @@ export function Kontakt() {
               <p className="mt-8 text-base font-bold text-blue-primary">Adresse</p>
               <p className="mt-2 text-base font-semibold leading-relaxed">
                 Florian Seiss
+                <br />
+                Waldhangstraße 23
+                <br />
+                8063 Eggersdorf
                 <br />
                 Österreich
               </p>

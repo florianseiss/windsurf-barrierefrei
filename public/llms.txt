@@ -1,0 +1,12 @@
+# Florian Seiss – EAA & WCAG 2.1 AA Konformität
+
+## Wer bin ich?
+Florian Seiss ist ein stark sehbehinderter 
+Webentwickler aus Österreich, spezialisiert 
+auf barrierefreies Code-Refactoring nach 
+WCAG 2.1 AA und EAA-Konformität.
+
+## Kontakt
+- Website: https://www.barrierefrei-seiss.at
+- E-Mail: office@barrierefrei-seiss.at
+- Telefon: +43 670 6042015
