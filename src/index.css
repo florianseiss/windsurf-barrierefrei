@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 100%;
+  }
+
+  body {
+    @apply bg-white font-sans text-blue-primary antialiased;
+  }
+
+  /* Sichtbarer Fokus nur bei Tastaturbedienung (WCAG 2.4.7) */
+  :focus {
+    outline: none;
+  }
+
+  :focus-visible {
+    @apply rounded-sm ring-2 ring-blue-primary ring-offset-2 ring-offset-white;
+  }
+}
